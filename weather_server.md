@@ -1,6 +1,6 @@
 sudo npm -g install sails
 
-sails new testProject
+sails new weather_server
 
-cd testProject
+cd weather_server
 sails lift
